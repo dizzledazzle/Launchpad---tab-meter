@@ -1,0 +1,6 @@
+{
+  "name": "Tabmeter",
+  "description": "Real-time browser tab and audio visualizer for Novation Launchpad controllers via Web Audio and Web MIDI.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
